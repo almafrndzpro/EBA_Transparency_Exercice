@@ -1,0 +1,22 @@
+# =====================================================================
+#  Files NOT published on GitHub
+# =====================================================================
+
+# --- Large raw EBA data (several files exceed GitHub's 100 MB limit).
+#     Download them from the EBA website, see README.md ---
+data/**/tr_cre*.csv
+data/**/tr_oth*.csv
+data/2015/Credit risk.csv
+data/2015/Other templates.csv
+
+# --- Large / regenerable consolidated outputs (rebuilt by running the notebooks) ---
+output/GigaBasePowered_2015_2024.csv
+output/GigaBasePowered_2015_2025.csv
+output/tr_oth_global.csv
+output/cre2025.csv
+
+# --- OS / Python noise ---
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
