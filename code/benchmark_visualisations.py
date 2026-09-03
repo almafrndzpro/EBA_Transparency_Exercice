@@ -1,22 +1,15 @@
 """
 Benchmark visualisations — reproduction Python des vues Power BI.
 
-Ce script reconstruit, à partir de la GigaBase consolidée, les visualisations du
-benchmark EBA en appliquant exactement les mêmes filtres que le rapport Power BI.
-
-Filtres (identiques au rapport) :
-  - Status = 0            (expositions performantes)
-  - Country_rank = 0      (total, sans ventilation géographique)
-  - NACE_codes = 0        (sans ventilation sectorielle)
+Filtres :
+  - Status = 0            
+  - Country_rank = 0      
+  - NACE_codes = 0        
   - Approach : SA (Portfolio=1) et/ou IRB (Portfolio=2)  [codes EBA officiels]
-  - Exposure : classes « parents » (EXPO_TOTAL), 606 (Equity) exclu
+  - Exposure : classes « parents »
   - Groupe de pairs : les TOP 15 banques par EAD total (IRB+SA). Toutes les
     comparaisons portent sur ce groupe. La médiane de référence est celle du
     TOP 10 (comme dans le rapport).
-
-Calé sur les captures de la présentation (BNP T1 2025 : EAD = 1 714 311 M€,
-RWA = 562 668 M€ ; médiane RW IRB des pairs = 25,3 %). Montants affichés en
-milliards d'euros (Md€). Figures enregistrées dans output/figures/.
 """
 import os
 from pathlib import Path
